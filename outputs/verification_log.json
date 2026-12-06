@@ -1,0 +1,785 @@
+{
+  "generated_utc": "2026-12-06T09:27:04.807165+00:00",
+  "input_file": "data_raw\\gaia_dr4_bh_candidates.csv",
+  "target_count": 126,
+  "gaia_dr4_ref_epoch_jyear": 2017.5,
+  "shifted_sky_trials": 1000,
+  "shifted_annulus_arcsec": [
+    30.0,
+    120.0
+  ],
+  "random_seed": 20261206,
+  "simbad": {
+    "match_radius_arcsec": 5.0,
+    "epoch_note": "Gaia DR4 coordinates PM-propagated from J2017.5 to SIMBAD J2000.0.",
+    "matched_targets": 49,
+    "otype_counts": {
+      "*": 13,
+      "SB*": 8,
+      "Em*": 6,
+      "LP?": 3,
+      "s*b": 3,
+      "EB*": 2,
+      "AB*": 1,
+      "Be*": 1,
+      "Be?": 1,
+      "HS?": 1,
+      "LP*": 1,
+      "PM*": 1,
+      "SB?": 1,
+      "V*": 1,
+      "WD*": 1,
+      "Y*?": 1,
+      "bC*": 1,
+      "pA*": 1,
+      "s*y": 1,
+      "sg*": 1
+    },
+    "server_used": "simbad.idia.ac.za",
+    "attempted_errors": {},
+    "raw_rows": 52
+  },
+  "catalogs": {
+    "uvit_dr1": {
+      "vizier_id": "J/ApJS/275/34/uvit_dr1",
+      "domain": "UV",
+      "match_radius_arcsec": 3.0,
+      "cone_radius_arcsec": 150.0,
+      "epoch_available": false,
+      "epoch_note": "Missing per-row observation epoch in VizieR UVIT DR1; matched at Gaia J2017.5.",
+      "cone_sources_fetched": 0,
+      "sources_with_epoch": 0,
+      "sources_missing_epoch": 0,
+      "observed_matched_targets": 0,
+      "observed_match_pairs": 0,
+      "shifted_sky_mean_matched_targets": 0.0,
+      "shifted_sky_std_matched_targets": 0.0,
+      "shifted_sky_max_matched_targets": 0,
+      "empirical_p_value": 1.0,
+      "query_status": {
+        "server_used": "vizier.cfa.harvard.edu",
+        "attempted_errors": {},
+        "status": "ok"
+      }
+    },
+    "galex_ais": {
+      "vizier_id": "II/335/galex_ais",
+      "domain": "UV",
+      "match_radius_arcsec": 3.0,
+      "cone_radius_arcsec": 150.0,
+      "epoch_available": false,
+      "epoch_note": "Missing per-row observation epoch in VizieR GALEX AIS; matched at Gaia J2017.5.",
+      "cone_sources_fetched": 711,
+      "sources_with_epoch": 0,
+      "sources_missing_epoch": 711,
+      "observed_matched_targets": 31,
+      "observed_match_pairs": 31,
+      "shifted_sky_mean_matched_targets": 0.306,
+      "shifted_sky_std_matched_targets": 0.5517,
+      "shifted_sky_max_matched_targets": 3,
+      "empirical_p_value": 0.0,
+      "query_status": {
+        "server_used": "vizier.cfa.harvard.edu",
+        "attempted_errors": {},
+        "status": "ok"
+      }
+    },
+    "xmm4d13s": {
+      "vizier_id": "IX/69/xmm4d13s",
+      "domain": "X-ray",
+      "match_radius_arcsec": 5.0,
+      "cone_radius_arcsec": 150.0,
+      "epoch_available": true,
+      "epoch_note": "Midpoint of MJD0 and MJD1; Gaia DR4 PM propagated to observation MJD.",
+      "cone_sources_fetched": 14,
+      "sources_with_epoch": 14,
+      "sources_missing_epoch": 0,
+      "observed_matched_targets": 0,
+      "observed_match_pairs": 0,
+      "shifted_sky_mean_matched_targets": 0.014,
+      "shifted_sky_std_matched_targets": 0.1175,
+      "shifted_sky_max_matched_targets": 1,
+      "empirical_p_value": 1.0,
+      "query_status": {
+        "server_used": "vizier.cfa.harvard.edu",
+        "attempted_errors": {},
+        "status": "ok"
+      }
+    },
+    "2sxps": {
+      "vizier_id": "IX/58/2sxps",
+      "domain": "X-ray",
+      "match_radius_arcsec": 5.0,
+      "cone_radius_arcsec": 150.0,
+      "epoch_available": true,
+      "epoch_note": "Midpoint of t.start1 and t.stop1; Gaia DR4 PM propagated to observation epoch.",
+      "cone_sources_fetched": 9,
+      "sources_with_epoch": 9,
+      "sources_missing_epoch": 0,
+      "observed_matched_targets": 1,
+      "observed_match_pairs": 1,
+      "shifted_sky_mean_matched_targets": 0.014,
+      "shifted_sky_std_matched_targets": 0.1175,
+      "shifted_sky_max_matched_targets": 1,
+      "empirical_p_value": 0.014,
+      "query_status": {
+        "server_used": "vizier.cfa.harvard.edu",
+        "attempted_errors": {},
+        "status": "ok"
+      }
+    },
+    "csc2master": {
+      "vizier_id": "IX/57/csc2master",
+      "domain": "X-ray",
+      "match_radius_arcsec": 3.0,
+      "cone_radius_arcsec": 150.0,
+      "epoch_available": false,
+      "epoch_note": "Missing per-row observation epoch in VizieR CSC 2.0 master; matched at Gaia J2017.5.",
+      "cone_sources_fetched": 26,
+      "sources_with_epoch": 0,
+      "sources_missing_epoch": 26,
+      "observed_matched_targets": 2,
+      "observed_match_pairs": 2,
+      "shifted_sky_mean_matched_targets": 0.003,
+      "shifted_sky_std_matched_targets": 0.0547,
+      "shifted_sky_max_matched_targets": 1,
+      "empirical_p_value": 0.0,
+      "query_status": {
+        "server_used": "vizier.cfa.harvard.edu",
+        "attempted_errors": {},
+        "status": "ok"
+      }
+    },
+    "erass1_m": {
+      "vizier_id": "J/A+A/682/A34/erass1-m",
+      "domain": "X-ray",
+      "match_radius_arcsec": 10.0,
+      "cone_radius_arcsec": 150.0,
+      "epoch_available": true,
+      "epoch_note": "eRASS1 catalog MJD; Gaia DR4 PM propagated to observation MJD.",
+      "cone_sources_fetched": 18,
+      "sources_with_epoch": 18,
+      "sources_missing_epoch": 0,
+      "observed_matched_targets": 0,
+      "observed_match_pairs": 0,
+      "shifted_sky_mean_matched_targets": 0.11,
+      "shifted_sky_std_matched_targets": 0.3345,
+      "shifted_sky_max_matched_targets": 2,
+      "empirical_p_value": 1.0,
+      "query_status": {
+        "server_used": "vizier.cfa.harvard.edu",
+        "attempted_errors": {},
+        "status": "ok"
+      }
+    },
+    "cat2rxs": {
+      "vizier_id": "J/A+A/588/A103/cat2rxs",
+      "domain": "X-ray",
+      "match_radius_arcsec": 15.0,
+      "cone_radius_arcsec": 150.0,
+      "epoch_available": true,
+      "epoch_note": "Midpoint of Obs.date1/Obs.time1 and Obs.date2/Obs.time2 when present; else fallback to J2017.5.",
+      "cone_sources_fetched": 2,
+      "sources_with_epoch": 2,
+      "sources_missing_epoch": 0,
+      "observed_matched_targets": 0,
+      "observed_match_pairs": 0,
+      "shifted_sky_mean_matched_targets": 0.02,
+      "shifted_sky_std_matched_targets": 0.14,
+      "shifted_sky_max_matched_targets": 1,
+      "empirical_p_value": 1.0,
+      "query_status": {
+        "server_used": "vizier.cfa.harvard.edu",
+        "attempted_errors": {},
+        "status": "ok"
+      }
+    }
+  },
+  "missing_epoch_catalogs": [
+    "uvit_dr1 (J/ApJS/275/34/uvit_dr1)",
+    "galex_ais (II/335/galex_ais)",
+    "csc2master (IX/57/csc2master)"
+  ],
+  "targets_with_any_uv_match": 31,
+  "targets_with_any_xray_match": 3,
+  "matched_targets_summary": [
+    {
+      "source_id": "166309345680003328",
+      "simbad_main_id": "TYC 2371-1112-1",
+      "simbad_otype": "*",
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J041958.6+313011",
+          "sep_arcsec": 0.771,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=17.3647; e_NUVmag=0.027300000190734863"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "674249224830802432",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J075620.2+221740",
+          "sep_arcsec": 0.4914,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=16.7387; e_NUVmag=0.024399999529123306"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "872974922074488320",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J072212.8+273806",
+          "sep_arcsec": 1.6022,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=21.4254; e_NUVmag=0.3264999985694885"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "1107730481491145216",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J060230.7+711455",
+          "sep_arcsec": 0.6093,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=19.7968; e_NUVmag=0.08479999750852585"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "1375023957225438976",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J152427.6+351137",
+          "sep_arcsec": 0.6542,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=18.6841; e_NUVmag=0.05270000174641609"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "1638362558356168832",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J172958.5+691011",
+          "sep_arcsec": 0.6707,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=18.442; e_NUVmag=0.04580000042915344"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "1648924329612859264",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J165438.9+683950",
+          "sep_arcsec": 0.6581,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=19.6142; e_NUVmag=0.08659999817609787"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "2047645660063606144",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [],
+      "xray_matches": [
+        {
+          "catalog": "2sxps",
+          "domain": "X-ray",
+          "id": "81804",
+          "sep_arcsec": 0.3481,
+          "epoch_mjd": 55786.1833,
+          "pm_applied": true,
+          "metrics": "CR0=0.0007750000222586095; FPO0=3.3890001671947265e-14; Err90=3.5999999046325684; Det=0"
+        }
+      ]
+    },
+    {
+      "source_id": "2143673707068703744",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J191210.6+595517",
+          "sep_arcsec": 0.7652,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=19.6571; e_NUVmag=0.10869999974966049"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "2154197991850898048",
+      "simbad_main_id": "ATO J279.4137+57.7282",
+      "simbad_otype": "EB*",
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J183739.2+574341",
+          "sep_arcsec": 0.519,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "FUVmag=20.6015; e_FUVmag=0.19120000302791595; NUVmag=16.5276; e_NUVmag=0.018300000578165054"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "2158711968118754944",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J180343.1+601928",
+          "sep_arcsec": 0.3541,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=20.7762; e_NUVmag=0.15360000729560852"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "2159045395019770368",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J181114.4+613726",
+          "sep_arcsec": 0.7063,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=21.5394; e_NUVmag=0.2745000123977661"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "2159958195829371776",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J182528.4+624611",
+          "sep_arcsec": 1.3797,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=21.6372; e_NUVmag=0.2935999929904938"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "2247415034332353024",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J195805.0+643027",
+          "sep_arcsec": 0.0786,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=19.3564; e_NUVmag=0.08919999748468399"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "2258859541625648896",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J183029.7+673403",
+          "sep_arcsec": 0.231,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=21.6887; e_NUVmag=0.20900000631809235"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "2293405887733040640",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J185306.4+785326",
+          "sep_arcsec": 0.6235,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=19.4074; e_NUVmag=0.06989999860525131"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "2641405849113242496",
+      "simbad_main_id": "TYC 5253-575-1",
+      "simbad_otype": "PM*",
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J235107.5-015238",
+          "sep_arcsec": 1.3491,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=18.7274; e_NUVmag=0.039400000125169754"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "3799849517726932864",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J114133.3+025254",
+          "sep_arcsec": 1.3644,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=21.9428; e_NUVmag=0.44600000977516174"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "4060423843624457728",
+      "simbad_main_id": "IRAS 17339-2821",
+      "simbad_otype": "LP?",
+      "uv_matches": [],
+      "xray_matches": [
+        {
+          "catalog": "csc2master",
+          "domain": "X-ray",
+          "id": "J173707.2-282323",
+          "sep_arcsec": 0.5823,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "Fluxb=4.5747255607451e-14; S/N=3.353; r0=1.343000054359436"
+        }
+      ]
+    },
+    {
+      "source_id": "4196042005770177280",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J195251.2-070648",
+          "sep_arcsec": 0.6048,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=21.5496; e_NUVmag=0.3077999949455261"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "4373465352415301632",
+      "simbad_main_id": "GALEX J172841.0-003451",
+      "simbad_otype": "SB*",
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J172841.0-003451",
+          "sep_arcsec": 0.7131,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=20.2808; e_NUVmag=0.11479999870061874"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "4767114601334275328",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J055706.4-564204",
+          "sep_arcsec": 1.2906,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=20.9299; e_NUVmag=0.25440001487731934"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "4794771545020267136",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J055424.9-483156",
+          "sep_arcsec": 0.3233,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "FUVmag=19.125; e_FUVmag=0.131400004029274; NUVmag=19.3689; e_NUVmag=0.09860000014305115"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "4967649197068254080",
+      "simbad_main_id": "GALEX J020835.5-372232",
+      "simbad_otype": "WD*",
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J020835.5-372232",
+          "sep_arcsec": 0.7916,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=19.6144; e_NUVmag=0.09929999709129333"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "5264087500537732480",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J071835.1-713558",
+          "sep_arcsec": 1.1647,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=21.644; e_NUVmag=0.29170000553131104"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "5276770092289757056",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J083314.9-631650",
+          "sep_arcsec": 0.2144,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=19.85; e_NUVmag=0.15070000290870667"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "5482419311171495808",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J060536.2-595724",
+          "sep_arcsec": 1.8632,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=20.0944; e_NUVmag=0.120899997651577"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "5495274698044307584",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J062201.4-573455",
+          "sep_arcsec": 0.6426,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=19.0699; e_NUVmag=0.09399999678134918"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "5876932703214903296",
+      "simbad_main_id": "2MASS J15140018-5912380",
+      "simbad_otype": "LP?",
+      "uv_matches": [],
+      "xray_matches": [
+        {
+          "catalog": "csc2master",
+          "domain": "X-ray",
+          "id": "J151400.2-591238",
+          "sep_arcsec": 0.276,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "Fluxb=1.7673234091431e-14; S/N=20.328; r0=0.7239999771118164"
+        }
+      ]
+    },
+    {
+      "source_id": "6175630189544877568",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J133708.4-302445",
+          "sep_arcsec": 1.397,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "FUVmag=21.9517; e_FUVmag=0.4316999912261963; NUVmag=17.0822; e_NUVmag=0.021700000390410423"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "6746254463549708544",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J193034.1-311249",
+          "sep_arcsec": 0.1895,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=19.4138; e_NUVmag=0.08649999648332596"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "6851959003182381312",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J200120.5-233941",
+          "sep_arcsec": 0.4008,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=20.055; e_NUVmag=0.11110000312328339"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "6905816175086865792",
+      "simbad_main_id": null,
+      "simbad_otype": null,
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J202629.7-085003",
+          "sep_arcsec": 0.4155,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "NUVmag=21.1766; e_NUVmag=0.22470000386238098"
+        }
+      ],
+      "xray_matches": []
+    },
+    {
+      "source_id": "6907829587034411520",
+      "simbad_main_id": "TYC 5188-327-1",
+      "simbad_otype": "*",
+      "uv_matches": [
+        {
+          "catalog": "galex_ais",
+          "domain": "UV",
+          "id": "GALEX J203259.3-065415",
+          "sep_arcsec": 0.3326,
+          "epoch_mjd": null,
+          "pm_applied": false,
+          "metrics": "FUVmag=21.9491; e_FUVmag=0.5005000233650208; NUVmag=15.5007; e_NUVmag=0.013199999928474426"
+        }
+      ],
+      "xray_matches": []
+    }
+  ]
+}

@@ -1,0 +1,741 @@
+{
+  "generated_utc": "2026-12-06T10:21:34.274586+00:00",
+  "target": {
+    "source_id": "4794771545020267136",
+    "name": "Gaia-BH20",
+    "ra": 88.60393812801694,
+    "dec": -48.53241632599003
+  },
+  "mast_observations": [
+    {
+      "obsid": "39461",
+      "obs_id": "6385517349360893952",
+      "filters": "FUV",
+      "t_exptime_s": 156.0,
+      "t_min_mjd": 54467.46247685185,
+      "t_max_mjd": 54477.46424768518,
+      "s_ra": 86.98870621767583,
+      "s_dec": -48.2093904674976,
+      "sep_from_center_deg": 1.1206,
+      "target_name": "AIS_415_1_74",
+      "covers_bh20_tile50415_fov": false
+    },
+    {
+      "obsid": "39467",
+      "obs_id": "6385517357950828544",
+      "filters": "FUV",
+      "t_exptime_s": 108.0,
+      "t_min_mjd": 54076.32666666667,
+      "t_max_mjd": 54076.32791666667,
+      "s_ra": 88.46188748277041,
+      "s_dec": -48.0436526406486,
+      "sep_from_center_deg": 0.4978,
+      "target_name": "AIS_415_1_82",
+      "covers_bh20_tile50415_fov": true
+    },
+    {
+      "obsid": "39467",
+      "obs_id": "6385517357950828544",
+      "filters": "NUV",
+      "t_exptime_s": 108.0,
+      "t_min_mjd": 54076.32666666667,
+      "t_max_mjd": 54076.32791666667,
+      "s_ra": 88.46188748277041,
+      "s_dec": -48.0436526406486,
+      "sep_from_center_deg": 0.4978,
+      "target_name": "AIS_415_1_82",
+      "covers_bh20_tile50415_fov": true
+    },
+    {
+      "obsid": "39470",
+      "obs_id": "6385517365467021312",
+      "filters": "FUV",
+      "t_exptime_s": 110.0,
+      "t_min_mjd": 54076.32996527778,
+      "t_max_mjd": 54076.331238425926,
+      "s_ra": 89.92905311294157,
+      "s_dec": -47.853453346268,
+      "sep_from_center_deg": 1.1141,
+      "target_name": "AIS_415_1_89",
+      "covers_bh20_tile50415_fov": false
+    },
+    {
+      "obsid": "39470",
+      "obs_id": "6385517365467021312",
+      "filters": "NUV",
+      "t_exptime_s": 110.0,
+      "t_min_mjd": 54076.32996527778,
+      "t_max_mjd": 54076.331238425926,
+      "s_ra": 89.92905311294157,
+      "s_dec": -47.853453346268,
+      "sep_from_center_deg": 1.1141,
+      "target_name": "AIS_415_1_89",
+      "covers_bh20_tile50415_fov": false
+    },
+    {
+      "obsid": "39461",
+      "obs_id": "6385517349360893952",
+      "filters": "NUV",
+      "t_exptime_s": 305.0,
+      "t_min_mjd": 54429.463368055556,
+      "t_max_mjd": 54477.46424768518,
+      "s_ra": 86.98870621767583,
+      "s_dec": -48.2093904674976,
+      "sep_from_center_deg": 1.1206,
+      "target_name": "AIS_415_1_74",
+      "covers_bh20_tile50415_fov": false
+    }
+  ],
+  "mast_covering_sg82_product_summary": {
+    "total_mast_obs_rows_within_0p65deg": 6,
+    "covering_obsids": [
+      "39467"
+    ],
+    "covering_unique_products_count": 201,
+    "covering_intensity_products": [
+      {
+        "obsID": "39467",
+        "filename": "AIS_415_sg82-fd-intbgsub.fits.gz",
+        "size_bytes": 6175168,
+        "subgroup": "--",
+        "description": "Background subtracted intensity map (J2000)"
+      },
+      {
+        "obsID": "39467",
+        "filename": "AIS_415_sg82-nd-intbgsub.fits.gz",
+        "size_bytes": 11201095,
+        "subgroup": "--",
+        "description": "Background subtracted intensity map (J2000)"
+      },
+      {
+        "obsID": "39467",
+        "filename": "AIS_415_sg82-fd-int.fits.gz",
+        "size_bytes": 2558977,
+        "subgroup": "Imaging Only",
+        "description": "Intensity map (J2000)"
+      },
+      {
+        "obsID": "39467",
+        "filename": "AIS_415_sg82-nd-int.fits.gz",
+        "size_bytes": 6539379,
+        "subgroup": "Imaging Only",
+        "description": "Intensity map (J2000)"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-fd-intbgsub.fits.gz",
+        "size_bytes": 6176776,
+        "subgroup": "--",
+        "description": "Background subtracted intensity map (J2000)"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-intbgsub.fits.gz",
+        "size_bytes": 11202575,
+        "subgroup": "--",
+        "description": "Background subtracted intensity map (J2000)"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-fd-int.fits.gz",
+        "size_bytes": 2560499,
+        "subgroup": "Imaging Only",
+        "description": "Intensity map (J2000)"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-int.fits.gz",
+        "size_bytes": 6540513,
+        "subgroup": "Imaging Only",
+        "description": "Intensity map (J2000)"
+      }
+    ],
+    "covering_count_exposure_products": [
+      {
+        "obsID": "39467",
+        "filename": "AIS_415_sg82-fd-cnt.fits.gz",
+        "size_bytes": 781082,
+        "subgroup": "--",
+        "description": "Count map (J2000)"
+      },
+      {
+        "obsID": "39467",
+        "filename": "AIS_415_sg82-fd-exp.fits.gz",
+        "size_bytes": 62380,
+        "subgroup": "--",
+        "description": "Exposure map (J2000)"
+      },
+      {
+        "obsID": "39467",
+        "filename": "AIS_415_sg82-nd-cnt.fits.gz",
+        "size_bytes": 2043184,
+        "subgroup": "--",
+        "description": "Count map (J2000)"
+      },
+      {
+        "obsID": "39467",
+        "filename": "AIS_415_sg82-nd-exp.fits.gz",
+        "size_bytes": 62948,
+        "subgroup": "--",
+        "description": "Exposure map (J2000)"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-fd-cnt.fits.gz",
+        "size_bytes": 782785,
+        "subgroup": "--",
+        "description": "Count map (J2000)"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-fd-exp.fits.gz",
+        "size_bytes": 64672,
+        "subgroup": "--",
+        "description": "Exposure map (J2000)"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-cnt.fits.gz",
+        "size_bytes": 2044741,
+        "subgroup": "--",
+        "description": "Count map (J2000)"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-exp.fits.gz",
+        "size_bytes": 65291,
+        "subgroup": "--",
+        "description": "Exposure map (J2000)"
+      }
+    ],
+    "covering_flag_artifact_products": [
+      {
+        "obsID": "39467",
+        "filename": "AIS_415_sg82-fd-flagstar.fits.gz",
+        "size_bytes": 9910,
+        "subgroup": "--",
+        "description": "Star catalog for flagging"
+      },
+      {
+        "obsID": "39467",
+        "filename": "AIS_415_sg82-nd-flagstar.fits.gz",
+        "size_bytes": 59953,
+        "subgroup": "--",
+        "description": "Star catalog for flagging"
+      },
+      {
+        "obsID": "39467",
+        "filename": "AIS_415_sg82-fd-flags.fits.gz",
+        "size_bytes": 11881,
+        "subgroup": "--",
+        "description": "Artifact Flag image (J2000)"
+      },
+      {
+        "obsID": "39467",
+        "filename": "AIS_415_sg82-nd-flags.fits.gz",
+        "size_bytes": 47931,
+        "subgroup": "--",
+        "description": "Artifact Flag image (J2000)"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-fd-cat_mch_flagstar.fits.gz",
+        "size_bytes": 8430,
+        "subgroup": "--",
+        "description": "Catalog of matches between -flagstar and -[n/f]-cat files"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-fd-flag_tbl.fits.gz",
+        "size_bytes": 2010,
+        "subgroup": "--",
+        "description": "Artifact and source star detailed info."
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-fd-flags.fits.gz",
+        "size_bytes": 12364,
+        "subgroup": "--",
+        "description": "Artifact Flag image (J2000)"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-fd-flagstar.fits.gz",
+        "size_bytes": 9915,
+        "subgroup": "--",
+        "description": "Star catalog for flagging"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-cat_mch_flagstar.fits.gz",
+        "size_bytes": 141794,
+        "subgroup": "--",
+        "description": "Catalog of matches between -flagstar and -[n/f]-cat files"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-flag_tbl.fits.gz",
+        "size_bytes": 66051,
+        "subgroup": "--",
+        "description": "Artifact and source star detailed info."
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-flags.fits.gz",
+        "size_bytes": 48485,
+        "subgroup": "--",
+        "description": "Artifact Flag image (J2000)"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-flagstar.fits.gz",
+        "size_bytes": 59958,
+        "subgroup": "--",
+        "description": "Star catalog for flagging"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-fd-flag_dichroic.ds9reg",
+        "size_bytes": 125,
+        "subgroup": "--",
+        "description": "Dichroic reflection flag regions"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-fd-flag_hotmask.fits.gz",
+        "size_bytes": 15714,
+        "subgroup": "--",
+        "description": "to be defined"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-fd-flag_rim.ds9reg",
+        "size_bytes": 194,
+        "subgroup": "--",
+        "description": "Rim flag region"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-fd-flag_varmask.fits.gz",
+        "size_bytes": 3788,
+        "subgroup": "--",
+        "description": "to be defined"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-fd-flag_varpix.fits.gz",
+        "size_bytes": 3788,
+        "subgroup": "--",
+        "description": "to be defined"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-flag_brtedge.ds9reg",
+        "size_bytes": 6767,
+        "subgroup": "--",
+        "description": "to be defined"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-flag_dichroic.ds9reg",
+        "size_bytes": 2503,
+        "subgroup": "--",
+        "description": "Dichroic reflection flag regions"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-flag_edge.ds9reg",
+        "size_bytes": 34811,
+        "subgroup": "--",
+        "description": "Edge flag regions"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-flag_hotmask.fits.gz",
+        "size_bytes": 7360,
+        "subgroup": "--",
+        "description": "to be defined"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-flag_rim.ds9reg",
+        "size_bytes": 194,
+        "subgroup": "--",
+        "description": "Rim flag region"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-flag_varmask.fits.gz",
+        "size_bytes": 3848,
+        "subgroup": "--",
+        "description": "to be defined"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-flag_varpix.fits.gz",
+        "size_bytes": 3839,
+        "subgroup": "--",
+        "description": "to be defined"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-flag_window.ds9reg",
+        "size_bytes": 699,
+        "subgroup": "--",
+        "description": "Window reflection regions"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82_premap-fd-flag_hotmask.fits.gz",
+        "size_bytes": 3951,
+        "subgroup": "--",
+        "description": "to be defined"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82_premap-nd-flag_hotmask.fits.gz",
+        "size_bytes": 3949,
+        "subgroup": "--",
+        "description": "to be defined"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-fd-cat_mch_flagstar_stats.ps",
+        "size_bytes": 80672,
+        "subgroup": "--",
+        "description": "Stats for NUV/FUV catalog matches to stars"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-fd-cat_mch_flagstar_stats.txt",
+        "size_bytes": 624,
+        "subgroup": "--",
+        "description": "Stats for NUV/FUV catalog matches to stars"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-fd-flag_dichroic_eq.ds9reg",
+        "size_bytes": 125,
+        "subgroup": "--",
+        "description": "Dichroic reflection flag regions"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-fd-flag_rim_eq.ds9reg",
+        "size_bytes": 194,
+        "subgroup": "--",
+        "description": "Regions affected by a rim artifact"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-fd-flagstar.ds9reg",
+        "size_bytes": 11635,
+        "subgroup": "--",
+        "description": "Star regions used to determine artifacts"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-cat_mch_flagstar_stats.ps",
+        "size_bytes": 347814,
+        "subgroup": "--",
+        "description": "Stats for NUV/FUV catalog matches to stars"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-cat_mch_flagstar_stats.txt",
+        "size_bytes": 624,
+        "subgroup": "--",
+        "description": "Stats for NUV/FUV catalog matches to stars"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-flag_brtedge_eq.ds9reg",
+        "size_bytes": 6767,
+        "subgroup": "--",
+        "description": "to be defined"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-flag_dichroic_eq.ds9reg",
+        "size_bytes": 2503,
+        "subgroup": "--",
+        "description": "Dichroic reflection flag regions"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-flag_edge_eq.ds9reg",
+        "size_bytes": 34811,
+        "subgroup": "--",
+        "description": "Regions affected by an edge artifact"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-flag_rim_eq.ds9reg",
+        "size_bytes": 194,
+        "subgroup": "--",
+        "description": "Regions affected by a rim artifact"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-flag_window_eq.ds9reg",
+        "size_bytes": 699,
+        "subgroup": "--",
+        "description": "Regions affected by a window reflection"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-flagstar.ds9reg",
+        "size_bytes": 92444,
+        "subgroup": "--",
+        "description": "Star regions used to determine artifacts"
+      }
+    ],
+    "covering_movie_or_time_products": [
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-fd-movie.fits.gz",
+        "size_bytes": 315570,
+        "subgroup": "--",
+        "description": "Time-slice count maps (J2000)"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-movie.fits.gz",
+        "size_bytes": 537208,
+        "subgroup": "--",
+        "description": "Time-slice count maps (J2000)"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82_premap-fd-movie.fits.gz",
+        "size_bytes": 315302,
+        "subgroup": "--",
+        "description": "Time-slice count maps (J2000)"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82_premap-nd-movie.fits.gz",
+        "size_bytes": 537043,
+        "subgroup": "--",
+        "description": "Time-slice count maps (J2000)"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-fd-movie_mask.fits.gz",
+        "size_bytes": 10064,
+        "subgroup": "--",
+        "description": "to be defined"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-nd-movie_mask.fits.gz",
+        "size_bytes": 10138,
+        "subgroup": "--",
+        "description": "to be defined"
+      },
+      {
+        "obsID": "129433",
+        "filename": "AIS_415_0001_sg82-scst.fits.gz",
+        "size_bytes": 34334,
+        "subgroup": "--",
+        "description": "Spacecraft state file"
+      }
+    ],
+    "raw6_photon_list_products_found": []
+  },
+  "inspected_small_fits_at_bh20": [
+    {
+      "file": "AIS_415_sg82-fd-flags.fits.gz",
+      "in_bounds": true,
+      "ndim": 2,
+      "px": 214.77,
+      "py": 92.99,
+      "center_value": 0.0,
+      "center_bits_decoded": null,
+      "patch_shape": [
+        7,
+        7
+      ],
+      "patch_bitwise_or": null,
+      "patch_unique_int_values": null,
+      "patch_max": 0.0,
+      "patch_sum": 0.0
+    },
+    {
+      "file": "AIS_415_sg82-nd-flags.fits.gz",
+      "in_bounds": true,
+      "ndim": 2,
+      "px": 214.77,
+      "py": 92.99,
+      "center_value": 0.0,
+      "center_bits_decoded": null,
+      "patch_shape": [
+        7,
+        7
+      ],
+      "patch_bitwise_or": null,
+      "patch_unique_int_values": null,
+      "patch_max": 1.0,
+      "patch_sum": 20.0
+    },
+    {
+      "file": "AIS_415_0001_sg82-fd-flags.fits.gz",
+      "in_bounds": true,
+      "ndim": 2,
+      "px": 214.77,
+      "py": 92.99,
+      "center_value": 0.0,
+      "center_bits_decoded": null,
+      "patch_shape": [
+        7,
+        7
+      ],
+      "patch_bitwise_or": null,
+      "patch_unique_int_values": null,
+      "patch_max": 0.0,
+      "patch_sum": 0.0
+    },
+    {
+      "file": "AIS_415_0001_sg82-fd-movie.fits.gz",
+      "in_bounds": true,
+      "ndim": 3,
+      "n_frames": 8,
+      "px": 214.77,
+      "py": 92.99,
+      "frame_box_sums_7x7pix": [
+        44.0,
+        38.0,
+        38.0,
+        31.0,
+        28.0,
+        34.0,
+        30.0,
+        0.0
+      ],
+      "frame_box_maxs_7x7pix": [
+        10.0,
+        10.0,
+        9.0,
+        6.0,
+        4.0,
+        11.0,
+        7.0,
+        0.0
+      ],
+      "exptime_header": 108.0,
+      "nframes_header": 7
+    },
+    {
+      "file": "AIS_415_0001_sg82-nd-flags.fits.gz",
+      "in_bounds": true,
+      "ndim": 2,
+      "px": 214.77,
+      "py": 92.99,
+      "center_value": 0.0,
+      "center_bits_decoded": null,
+      "patch_shape": [
+        7,
+        7
+      ],
+      "patch_bitwise_or": null,
+      "patch_unique_int_values": null,
+      "patch_max": 1.0,
+      "patch_sum": 20.0
+    },
+    {
+      "file": "AIS_415_0001_sg82-nd-movie.fits.gz",
+      "in_bounds": true,
+      "ndim": 3,
+      "n_frames": 8,
+      "px": 214.77,
+      "py": 92.99,
+      "frame_box_sums_7x7pix": [
+        161.0,
+        185.0,
+        170.0,
+        180.0,
+        184.0,
+        183.0,
+        139.0,
+        0.0
+      ],
+      "frame_box_maxs_7x7pix": [
+        18.0,
+        32.0,
+        21.0,
+        23.0,
+        32.0,
+        17.0,
+        22.0,
+        0.0
+      ],
+      "exptime_header": 108.0,
+      "nframes_header": 7
+    },
+    {
+      "file": "AIS_415_0001_sg82_premap-fd-movie.fits.gz",
+      "in_bounds": true,
+      "ndim": 3,
+      "n_frames": 8,
+      "px": 214.77,
+      "py": 92.99,
+      "frame_box_sums_7x7pix": [
+        44.0,
+        38.0,
+        38.0,
+        31.0,
+        28.0,
+        34.0,
+        30.0,
+        0.0
+      ],
+      "frame_box_maxs_7x7pix": [
+        10.0,
+        10.0,
+        9.0,
+        6.0,
+        4.0,
+        11.0,
+        7.0,
+        0.0
+      ],
+      "exptime_header": 108.0,
+      "nframes_header": 7
+    },
+    {
+      "file": "AIS_415_0001_sg82_premap-nd-movie.fits.gz",
+      "in_bounds": true,
+      "ndim": 3,
+      "n_frames": 8,
+      "px": 214.77,
+      "py": 92.99,
+      "frame_box_sums_7x7pix": [
+        161.0,
+        185.0,
+        170.0,
+        180.0,
+        184.0,
+        183.0,
+        139.0,
+        0.0
+      ],
+      "frame_box_maxs_7x7pix": [
+        18.0,
+        32.0,
+        21.0,
+        23.0,
+        32.0,
+        17.0,
+        22.0,
+        0.0
+      ],
+      "exptime_header": 108.0,
+      "nframes_header": 7
+    }
+  ],
+  "skeptical_assessment": {
+    "nafl_1_edge_or_reflection": "PARTIAL_CHECK_ONLY: MAST provides exact pixel flag maps (-nd-flags.fits.gz / -fd-flags.fits.gz) and artifact DS9 regions (-nd-flag_edge_eq.ds9reg, -nd-flag_window_eq.ds9reg), plus -nd-int/-fd-int intensity maps. These confirm whether Gaia-BH20 sits directly on an edge-flagged pixel (bit 0) vs adjacent 1-2\" wing, and whether a bright star reflection/ghost overlaps the aperture\u2014but if bit 0 (edge) is set across the outer rim (r.fov=0.498 deg, where 23/40 local sources carry Nafl&1), MAST flag maps alone cannot prove the photometry is bias-free without an interior-FOV repeat observation.",
+    "108s_flare_or_transient": "CANNOT_FULLY_RULE_OUT_FROM_COADD_PRODUCTS: Standard MAST GALEX imaging products list no -raw6 photon-list/event file in the public sg82 product manifest (only -movie.fits.gz time-slice count maps when present for the visit, with total visit exposure ~108 s). Testing millisecond/second-scale flare spikes inside 108 s requires raw photon-list (raw6/gPhoton) data if archived externally, and ruling out a longer minutes-to-hours flare requires a second independent UV epoch (MAST has only 1 covering GALEX AIS visit here).",
+    "unresolved_background_qso_or_galaxy": "CANNOT_RULE_OUT_FROM_MAST_GALEX: GALEX's ~4.5\" FWHM PSF (1.5\"/pix) cannot resolve an uncataloged G>21 background QSO/AGN within ~1-2\" of Gaia-BH20; sub-arcsecond UV imaging (HST or AstroSat UVIT) or spectroscopy is required."
+  }
+}

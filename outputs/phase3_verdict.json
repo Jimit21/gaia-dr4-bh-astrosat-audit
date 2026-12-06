@@ -1,0 +1,146 @@
+{
+  "generated_utc": "2026-12-06T10:06:22.514864+00:00",
+  "phase": "Phase 3 Final Skeptical Falsification & Sanity Audit",
+  "targets": {
+    "2047645660063606144": {
+      "name": "Gaia-BH10",
+      "conservative_status": "NOT_CONFIRMED_ACCRETION",
+      "confidence_level": 1,
+      "key_verified_facts": {
+        "distance_pc": 2609.4,
+        "primary_star": "sdB (Teff=15,027 K, logg=4.62, [M/H]=-1.00, Gaia phot_variable_flag=VARIABLE)",
+        "orbit": "m1=0.45 Msun, m2=8.88 Msun, P=1820.1 d, e=0.146",
+        "xray_match": "2SXPS J195054.5+354149 (sep=0.35\", Det=0 Good, Warning=0.0, NDet=2/12, Ct0=23, bgCt0=9.62, Pcst0=0.793, FPO0=3.39e-14 erg/s/cm2, Lx~2.76e31 erg/s)",
+        "astrosat_uvit_dr1": "matches=0 (PRADAN=403, UVIT DR1 is partial footprint)",
+        "gaia_neighbors_15arcsec": 16,
+        "nearest_gaia_neighbor": "2047645660040685824 at 4.62\" (G=20.24)"
+      },
+      "local_background_and_catalog_checks": {
+        "swift_2sxps_300arcsec": {
+          "cone_radius_arcsec": 300.0,
+          "total_2sxps_sources": 4,
+          "background_2sxps_excluding_target": 3,
+          "expected_chance_inside_err90_3p6arcsec": 0.000432,
+          "expected_chance_inside_xrt_9arcsec_hpr": 0.0027,
+          "global_126_target_2sxps_p_value": 0.014
+        },
+        "external_qso_15arcsec": {
+          "VII/290/catalog": {
+            "status": "ok",
+            "hits_within_15arcsec": 0
+          },
+          "VII/294/catalog": {
+            "status": "ok",
+            "hits_within_15arcsec": 0
+          }
+        }
+      },
+      "what_is_ruled_out": [
+        "Swift optical loading artifact (2SXPS Warning=0.0).",
+        "Cataloged bright Milliquas QSO within 15\" (0 matches).",
+        "2MASS K-band IR excess claim (K=15.10 has Qflg=ABU upper limit and Cflg=cc0 neighbor confusion; CatWISE W1-W2=-0.016 is flat).",
+        "High-luminosity BH accretion outburst (Lx~2.76e31 erg/s is quiescent/faint, Det1=-1 soft band absorbed by NHg=5.32e21 cm^-2)."
+      ],
+      "falsification_checklist_not_ruled_out": [
+        {
+          "id": "sdB_wind_or_magnetic_coronal_emission",
+          "status": "NOT_RULED_OUT",
+          "detail": "Visible primary is a VARIABLE 15,027 K sdB star; weak intrinsic wind/coronal or magnetic X-ray emission at Lx~2.8e31 erg/s cannot be ruled out with 23 total photons."
+        },
+        {
+          "id": "xrt_beam_contaminant_or_faint_agn",
+          "status": "NOT_RULED_OUT",
+          "detail": "Swift-XRT PSF is ~18\" HPD (Err90=3.6\") in a crowded Galactic field (b=+4.62 deg, 16 Gaia stars <15\", 1 at 4.62\"); an optically faint G>21 background AGN or faint coronal neighbor inside the XRT beam is not ruled out."
+        },
+        {
+          "id": "low_photon_statistics_unconstrained_spectrum",
+          "status": "NOT_RULED_OUT",
+          "detail": "Only ~13.4 net photons (Ct0=23.0 vs bgCt0=9.62) detected in 2/12 visits; spectral parameters (Gam1, kTAH) are unconstrained and 3XMM/2CSC coverage is absent."
+        },
+        {
+          "id": "astrosat_untested_archival_coverage",
+          "status": "NOT_RULED_OUT",
+          "detail": "UVIT DR1 returned 0 sources within 150\", and AstroSat SXT/LAXPC/non-DR1 UVIT pointings remain unverified due to PRADAN HTTP 403."
+        }
+      ],
+      "required_higher_resolution_data": [
+        "Chandra ACIS (<1\" astrometry) or XMM-Newton deep pointing to isolate X-ray centroid from the 4.62\" neighbor and faint field AGN, and collect >100 counts for spectral/absorption fitting.",
+        "Optical/UV time-series spectroscopy or UVIT/HST UV imaging to test whether the sdB photometric variability correlates with X-ray emission or orbital phase.",
+        "Manual AstroSat PRADAN/AstroBrowse SXT & UVIT pointing check for coordinates (297.7272, +35.6969)."
+      ]
+    },
+    "4794771545020267136": {
+      "name": "Gaia-BH20",
+      "conservative_status": "UNVERIFIED_UV_CANDIDATE",
+      "confidence_level": 1,
+      "key_verified_facts": {
+        "distance_pc": 1298.0,
+        "primary_star": "Cool G/K dwarf (Teff=5,471 K, logg=4.57, BP-RP_0=0.95, M_G0=5.96, SkyMapper u-g=0.97)",
+        "orbit": "m1=0.71 Msun, m2=7.82 Msun, P=586.0 d, e=0.432",
+        "uv_match": "GALEX J055424.9-483156 (sep=0.32\", FUV=19.125\u00b10.131, NUV=19.369\u00b10.099, FUV-NUV=-0.244, M_FUV~8.01, M_NUV~8.26, fS/G=0.984, nS/G=0.983, FUVexp=108 s, NUVexp=108 s, Fafl=0, Nafl=1)",
+        "astrosat_uvit_dr1": "matches=0 (PRADAN=403, UVIT DR1 is partial footprint)",
+        "gaia_neighbors_15arcsec": 1,
+        "nearest_gaia_neighbor": "4794771472005193216 at 10.66\" (G=19.66)"
+      },
+      "local_background_and_catalog_checks": {
+        "galex_ais_300arcsec": {
+          "cone_radius_arcsec": 300.0,
+          "total_galex_ais_sources": 40,
+          "background_galex_excluding_target": 39,
+          "fuv_detected_sources_in_300arcsec": 3,
+          "sources_with_nafl_bit0_in_300arcsec": 23,
+          "expected_chance_any_galex_inside_0p323arcsec": 4.5e-05,
+          "expected_chance_any_galex_inside_4p5arcsec_psf": 0.008775,
+          "expected_chance_fuv_source_inside_4p5arcsec_psf": 0.00045,
+          "global_126_target_galex_p_value": 0.0
+        },
+        "external_qso_and_wd_15arcsec": {
+          "VII/290/catalog": {
+            "status": "ok",
+            "hits_within_15arcsec": 0
+          },
+          "VII/294/catalog": {
+            "status": "ok",
+            "hits_within_15arcsec": 0
+          },
+          "J/MNRAS/508/3877/maincat": {
+            "status": "ok",
+            "hits_within_15arcsec": 0
+          }
+        }
+      },
+      "what_is_ruled_out": [
+        "Blending with a bright Gaia-resolved neighbor (0 Gaia stars <10.6\"; SkyMapper/2MASS/CatWISE all match a single unblended G=16.37 star).",
+        "Photospheric UV emission from the cool 5,471 K star alone (SkyMapper u-g=0.97 drops normally in near-UV/blue optical, whereas FUV=19.125 / FUV-NUV=-0.244 requires a hot or non-photospheric UV source).",
+        "Cataloged Milliquas QSO or isolated Gaia white dwarf within 15\" (0 matches)."
+      ],
+      "falsification_checklist_not_ruled_out": [
+        {
+          "id": "galex_edge_artifact_or_reflection",
+          "status": "NOT_RULED_OUT",
+          "detail": "Nafl=1 (bit 0 = detector edge/window reflection near NUV) at r.fov=0.497789 deg in a single 108.0 s AIS visit (tile=50415, img=2625); 23/40 sources in the 300\" field carry Nafl bit 0, so raw GALEX intensity/flag maps must be inspected."
+        },
+        {
+          "id": "single_visit_stellar_flare_or_activity",
+          "status": "NOT_RULED_OUT",
+          "detail": "AIS exposure is only 108 s in FUV and NUV; a brief chromospheric UV flare on the cool star cannot be excluded without a second UV epoch or photon-level visit lightcurve."
+        },
+        {
+          "id": "unresolved_background_qso_or_uv_galaxy",
+          "status": "NOT_RULED_OUT",
+          "detail": "Inside GALEX's ~4.5\" PSF (chance alignment of any GALEX source <4.5\" is ~0.88%, and FUV-detected source <0.32\" is small but nonzero), an uncataloged G>21 QSO/star-forming galaxy hidden behind the G=16.37 star is not ruled out."
+        },
+        {
+          "id": "white_dwarf_companion_not_bh_accretion",
+          "status": "NOT_RULED_OUT",
+          "detail": "Even if physically real, M_FUV~8.01 and FUV-NUV=-0.244 match a hot (~20,000-30,000 K) white dwarf companion (e.g. a hierarchical triple or WD+star system, analogous to Gaia-BH21) rather than BH accretion."
+        }
+      ],
+      "required_higher_resolution_data": [
+        "MAST GALEX raw FUV/NUV intensity, count, and artifact map inspection for tile=50415 (img=2625) plus photon-level time-tagging over the 108 s visit to test for edge reflection or flare variability.",
+        "Sub-arcsecond UV imaging (HST STIS/WFC3 or AstroSat UVIT FUV/NUV at ~1.2-1.5\" PSF) to confirm exact <0.2\" coincidence with the Gaia star and check FUV-NUV repeatability.",
+        "UV/blue optical spectroscopy (e.g. HST COS/STIS or ground-based blue-arm spectrum) to distinguish hot WD Balmer/Lyman absorption, accretion emission lines, or background QSO emission lines."
+      ]
+    }
+  }
+}

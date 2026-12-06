@@ -1,0 +1,25 @@
+# PRIVATE CONTEXT - NEVER PUSH TO GITHUB
+.agents/
+personal-mission.md
+
+# Local environment & OS files
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+Thumbs.db
+
+# Raw & heavy data downloads
+data_raw/
+*.fits
+*.fit
+*.fits.gz
+*.tif
+*.tiff
+*.nc
+*.h5
+*.zip
+*.tar.gz
+*.log

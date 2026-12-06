@@ -1,0 +1,26 @@
+# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Raw & heavy datasets (Python reads these, AI does not)
+data_raw/
+*.fits
+*.fit
+*.fits.gz
+*.vot
+*.parquet
+*.h5
+*.hdf5
+*.tif
+*.tiff
+*.nc
+*.zip
+*.tar.gz
+*.gz
+
+# Large generated figures & logs
+outputs/figures_raw/
+*.log

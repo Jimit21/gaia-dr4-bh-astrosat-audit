@@ -1,0 +1,112 @@
+{
+  "generated_utc": "2026-12-06T10:34:30.602852+00:00",
+  "audit_status": "COMPLETE_CONSERVATIVE_FREEZE",
+  "dataset_census": {
+    "total_gaia_dr4_candidates": 126,
+    "confidence_level_1_count": 26,
+    "simbad_matched_within_5arcsec_j2000_pm": 49,
+    "uvit_dr1_matched_within_3arcsec": 0,
+    "any_uv_matched": 31,
+    "any_xray_matched": 3,
+    "non_refuted_uv_or_xray_hits": 10,
+    "crowding_blend_risk_within_15arcsec": 52
+  },
+  "priority_target_verdicts": {
+    "2047645660063606144": {
+      "name": "Gaia-BH10",
+      "final_status": "NOT_CONFIRMED_ACCRETION",
+      "summary": "Swift 2SXPS J195054.5+354149 (sep=0.35\", Det=0 Good, Ct0=23 vs bgCt0=9.62, NDet=2/12, Lx~2.76e31 erg/s at d~2.61 kpc) is a real faint X-ray detection, but BH accretion is NOT confirmed: the visible primary is a VARIABLE 15,027 K sdB star, Swift-XRT's ~18\" HPD beam encloses 16 Gaia neighbors <15\" (nearest 4.62\"), and AstroSat SXT/non-DR1 UVIT coverage remains unverified (PRADAN 403).",
+      "not_ruled_out": [
+        "sdB_wind_or_magnetic_coronal_emission",
+        "xrt_beam_contaminant_or_faint_agn",
+        "low_photon_statistics_unconstrained_spectrum",
+        "astrosat_untested_archival_coverage"
+      ],
+      "required_next_data": [
+        "Chandra ACIS (<1\" astrometry) or XMM-Newton deep pointing to isolate X-ray centroid from the 4.62\" neighbor and faint field AGN, and collect >100 counts for spectral/absorption fitting.",
+        "Optical/UV time-series spectroscopy or UVIT/HST UV imaging to test whether the sdB photometric variability correlates with X-ray emission or orbital phase.",
+        "Manual AstroSat PRADAN/AstroBrowse SXT & UVIT pointing check for coordinates (297.7272, +35.6969)."
+      ]
+    },
+    "4794771545020267136": {
+      "name": "Gaia-BH20",
+      "final_status": "UNVERIFIED_UV_CANDIDATE",
+      "summary": "GALEX J055424.9-483156 (sep=0.32\", FUV=19.125\u00b10.131, NUV=19.369\u00b10.099, FUV-NUV=-0.244, M_FUV~8.01 at d~1.30 kpc) is unblended in Gaia (0 stars <10.6\"). MAST AIS_415_sg82 (obsid 39467, 108 s) shows center pixel flag 0.0 in FUV/NUV and steady 7-slice movie counts, ruling out a ~15 s glitch. However, Nafl=1 edge-adjacent pixels (r.fov=0.498 deg), a >108 s flare, an unresolved G>21 QSO in GALEX's ~4.5\" PSF, or a non-accreting hot WD companion remain open.",
+      "mast_fits_inspected_count": 8,
+      "not_ruled_out": [
+        "galex_edge_artifact_or_reflection",
+        "single_visit_stellar_flare_or_activity",
+        "unresolved_background_qso_or_uv_galaxy",
+        "white_dwarf_companion_not_bh_accretion"
+      ],
+      "required_next_data": [
+        "MAST GALEX raw FUV/NUV intensity, count, and artifact map inspection for tile=50415 (img=2625) plus photon-level time-tagging over the 108 s visit to test for edge reflection or flare variability.",
+        "Sub-arcsecond UV imaging (HST STIS/WFC3 or AstroSat UVIT FUV/NUV at ~1.2-1.5\" PSF) to confirm exact <0.2\" coincidence with the Gaia star and check FUV-NUV repeatability.",
+        "UV/blue optical spectroscopy (e.g. HST COS/STIS or ground-based blue-arm spectrum) to distinguish hot WD Balmer/Lyman absorption, accretion emission lines, or background QSO emission lines."
+      ]
+    }
+  },
+  "other_non_refuted_hits_summary": [
+    {
+      "source_id": "1107730481491145216",
+      "gaia_name": "Gaia-BH7",
+      "confidence_level": "1",
+      "hit_catalog": "galex_ais",
+      "verdict_tier": "NUV_ONLY_NEEDS_SED_CHECK"
+    },
+    {
+      "source_id": "4373465352415301632",
+      "gaia_name": "Gaia-BH1",
+      "confidence_level": "1",
+      "hit_catalog": "galex_ais",
+      "verdict_tier": "KNOWN_BH1_PHOTOSPHERIC_OR_CROWDED"
+    },
+    {
+      "source_id": "4967649197068254080",
+      "gaia_name": "Gaia-BH21",
+      "confidence_level": "1",
+      "hit_catalog": "galex_ais",
+      "verdict_tier": "KNOWN_WD_COMPANION_CHECK"
+    },
+    {
+      "source_id": "6905816175086865792",
+      "gaia_name": "Gaia-BH26",
+      "confidence_level": "1",
+      "hit_catalog": "galex_ais",
+      "verdict_tier": "NUV_ONLY_NEEDS_SED_CHECK"
+    },
+    {
+      "source_id": "1375023957225438976",
+      "gaia_name": "Gaia-BHOI-027",
+      "confidence_level": "2",
+      "hit_catalog": "galex_ais",
+      "verdict_tier": "LOW_PRIORITY_NUV_CONF2"
+    },
+    {
+      "source_id": "4060423843624457728",
+      "gaia_name": "Gaia-BHOI-072",
+      "confidence_level": "2",
+      "hit_catalog": "csc2master",
+      "verdict_tier": "LOW_PRIORITY_CROWDED_CONF2"
+    },
+    {
+      "source_id": "5876932703214903296",
+      "gaia_name": "Gaia-BHOI-111",
+      "confidence_level": "2",
+      "hit_catalog": "csc2master",
+      "verdict_tier": "LOW_PRIORITY_CROWDED_CONF2"
+    },
+    {
+      "source_id": "6907829587034411520",
+      "gaia_name": "Gaia-BHOI-123",
+      "confidence_level": "2",
+      "hit_catalog": "galex_ais",
+      "verdict_tier": "LIKELY_PHOTOSPHERIC_UV_TAIL"
+    }
+  ],
+  "archive_limits": {
+    "astrosat_uvit_dr1": "Early UVIT pointings only (0/126 matches within 3\" or 150\" cones).",
+    "pradan_as1": "HTTP 403 from this environment; full AstroSat SXT/LAXPC/UVIT footprint unverified.",
+    "no_new_external_queries": true
+  }
+}
